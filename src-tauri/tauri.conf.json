@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Shadowmoon Node",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "identifier": "com.shadowmoon.node",
   "build": {
     "beforeDevCommand": "npm run dev",
@@ -25,11 +25,15 @@
         "backgroundColor": "#050505"
       }
     ],
-    "security": { "csp": null }
+    "security": {
+      "csp": null
+    }
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis"],
+    "targets": [
+      "nsis"
+    ],
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
