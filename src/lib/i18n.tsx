@@ -17,6 +17,14 @@ import {
 /** Node 专属文案 */
 const NODE_EN: Dict = {
   "节点": "Nodes",
+  // 带宽测试
+  "带宽测试": "Bandwidth",
+  "下载": "Down",
+  "上传": "Up",
+  "开始测速": "Run test",
+  "再测": "Again",
+  "测速中…": "Testing…",
+  "会消耗约 {n} MB 流量": "Uses about {n} MB",
   "添加节点": "Add nodes",
   "每行一个：名称 host:port": "One per line: name host:port",
   "导入": "Import",
