@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { PreferenceControls, useI18n } from "./lib/i18n";
+import SpeedPanel from "./SpeedPanel";
 import { isShell } from "./lib/format";
 import { CloseIcon, FolderOpenIcon, MaxIcon, MinIcon } from "./components/icons";
 
@@ -332,6 +333,8 @@ export default function App() {
           </div>
         </div>
       </section>
+
+      <SpeedPanel />
 
       <div className="filters">
         <button className={`chip${filter === "all" ? " on" : ""}`} onClick={() => setFilter("all")}>
